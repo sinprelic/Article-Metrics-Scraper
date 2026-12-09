@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:33:51Z",
+  "generated_at": "2026-12-09T11:40:39Z",
   "articles": {
     "biorxiv_support_cells": {
       "source": "biorxiv",
@@ -46,7 +46,7 @@
       "source": "edmond",
       "doi": "10.17617/3.7M",
       "article_url": "https://edmond.mpg.de/dataset.xhtml?persistentId=doi%3A10.17617%2F3.7M",
-      "downloads": 277
+      "downloads": 278
     },
     "edmond_3_9v6mom": {
       "source": "edmond",
@@ -64,7 +64,7 @@
       "source": "springer_nature",
       "doi": "10.1007/s00441-024-03909-3",
       "article_url": "https://link.springer.com/article/10.1007/s00441-024-03909-3",
-      "accesses": 4312,
+      "accesses": 4330,
       "citations": 2
     },
     "human_colon_final_pub": {
@@ -72,8 +72,8 @@
       "doi": "10.3389/fimmu.2025.1677943",
       "article_url": "https://doi.org/10.3389/fimmu.2025.1677943",
       "citations": 4,
-      "views": 4208,
-      "downloads": 736
+      "views": 4212,
+      "downloads": 743
     }
   }
 }
