@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:40:39Z",
+  "generated_at": "2026-12-11T15:23:51Z",
   "articles": {
     "biorxiv_support_cells": {
       "source": "biorxiv",
@@ -38,15 +38,15 @@
       "metrics_provider": "figshare_stats_and_openalex",
       "doi": "10.6084/m9.figshare.27994004",
       "article_url": "https://figshare.com/articles/journal_contribution/Supplementary_data_for_research_project_b_Expression_of_b_b_i_Drosophila_melanogaster_i_b_b_V-ATPases_in_olfactory_sensillum_support_cells_b_/27994004",
-      "views": 143,
-      "downloads": 91,
+      "views": 144,
+      "downloads": 92,
       "citations": 0
     },
     "edmond_3_7m": {
       "source": "edmond",
       "doi": "10.17617/3.7M",
       "article_url": "https://edmond.mpg.de/dataset.xhtml?persistentId=doi%3A10.17617%2F3.7M",
-      "downloads": 278
+      "downloads": 321
     },
     "edmond_3_9v6mom": {
       "source": "edmond",
@@ -64,7 +64,7 @@
       "source": "springer_nature",
       "doi": "10.1007/s00441-024-03909-3",
       "article_url": "https://link.springer.com/article/10.1007/s00441-024-03909-3",
-      "accesses": 4330,
+      "accesses": 4347,
       "citations": 2
     },
     "human_colon_final_pub": {
@@ -72,8 +72,8 @@
       "doi": "10.3389/fimmu.2025.1677943",
       "article_url": "https://doi.org/10.3389/fimmu.2025.1677943",
       "citations": 4,
-      "views": 4212,
-      "downloads": 743
+      "views": 4228,
+      "downloads": 751
     }
   }
 }
