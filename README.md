@@ -1,7 +1,9 @@
 # Article Metrics Scraper
 
 Ssmall, extensible Python project for collecting publication usage metrics and
-publishing them as JSON. Each sci website has a separate scraper module. For personal use on my webpage; provided as is!
+publishing them as JSON. Each sci website has a separate scraper module.
+
+For personal use on my webpage and GItHub repos; provided as is! :-)
 
 ## Current scraper
 
