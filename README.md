@@ -5,40 +5,40 @@ publishing them as JSON. Each website has a separate scraper module.
 
 ## Current scraper
 
-The bioRxiv scraper reads the article's lifetime usage table from its
+_bioRxiv_ scraper reads the article's lifetime usage table from its
 `article-metrics` HTML page and totals its monthly **Abstract**, **Full**, and
 **Pdf** counts. bioRxiv's documented API provides article metadata, not these
 usage counts, so the scraper parses the metrics page.
 
-The SSRN scraper reads **Downloads** and **Abstract Views** from each paper's
+_SSRN_ scraper reads **Downloads** and **Abstract Views** from each paper's
 statistics section. The Preprints.org scraper reads **Downloads** and **Views**
 from its manuscript page. Each scraper expects the source page to be publicly
 accessible and fails explicitly if the site blocks the request or changes its
 metrics markup.
 
-The MDPI scraper resolves the article DOI and reads its **Article views** and
+_MDP scraper_ resolves the article DOI and reads its **Article views** and
 **Citations** counts from the landing page.
 
-The Figshare scraper reads **views** and **downloads** from Figshare's public
+_Figshare_ scraper reads **views** and **downloads** from Figshare's public
 Statistics API and **citations** from OpenAlex's DOI record. The article
 metadata API does not include Figshare usage totals.
 
-The Springer Nature scraper reads **Accesses** and **Citations** from the
+_Springer Nature_ scraper reads **Accesses** and **Citations** from the
 article metrics bar on SpringerLink. Springer returned a client challenge to
 the scraper's direct Python request during setup; if this blocks GitHub
 Actions too, the scraper reports the error rather than attempting to bypass
 the challenge.
 
-The Frontiers scraper reads **Citations**, **Views**, and **Downloads** from
+_Frontiers_ scraper reads **Citations**, **Views**, and **Downloads** from
 Frontiers' public article-totals API using the article number in its DOI.
 
-The EDMOND scraper reads the aggregate **Downloads** count from the dataset
+_EDMOND_ scraper reads the aggregate **Downloads** count from the dataset
 page's **Dataset Metrics** section. Dataverse's public API provides monthly
 Make Data Count metrics, not this aggregate count. The scraper does not work
 around EDMOND's anti-bot challenge; if the dataset page is blocked, the scrape
 fails explicitly and the existing metrics file is left unchanged.
 
-The SSRN and Preprints.org pages rendered in the browser during setup, but
+_SSRN_ and _Preprints.org_ pages rendered in the browser during setup, but
 direct HTTP requests from this environment received HTTP 403. The MDPI page
 also returned HTTP 403. GitHub Actions has also received HTTP 403 from
 Preprints.org. When one scraper fails, the run logs a warning, retains that
@@ -60,11 +60,11 @@ timestamp in `data/metrics.json`. It scrapes only when at least 48 hours have
 passed since the previous successful scrape, then commits updated JSON. Daily
 checks avoid the month-boundary gaps of a `*/2` day-of-month cron schedule.
 
-The workflow needs permission to write repository contents. Enable
+<!-- The workflow needs permission to write repository contents. Enable
 **Settings → Actions → General → Workflow permissions → Read and write
 permissions**. Branch protection that disallows bot pushes will also need to
 be adjusted or the workflow's commit step replaced with an artifact/deployment
-step.
+step. -->
 
 You can run it manually from **Actions → Scrape article metrics → Run
 workflow**. Select `force` to scrape immediately.
@@ -133,7 +133,7 @@ contains one entry per configured article:
 
 ## Shields.io badge template
 
-After pushing this project to GitHub, replace the placeholders below with its
+After pushing project to GitHub, replace placeholders below with its
 owner, repository, and branch. Use the `raw.githubusercontent.com` URL as the
 JSON source and query one metric at a time:
 
@@ -159,10 +159,10 @@ JSON source and query one metric at a time:
 
 Shields.io caches badge responses, so displayed values may lag behind a scrape.
 
-## Add another website
+<!-- ## Add another website
 
 Create a scraper module under `src/article_metrics_scraper/scrapers/`, with a
 function accepting one article's configuration and returning a dictionary of
 integer metrics. Register its source in `src/article_metrics_scraper/cli.py`,
 then add entries using that source to `config/articles.json`. Keep site-specific
-HTTP and parsing behavior in its own module.
+HTTP and parsing behavior in its own module. -->
